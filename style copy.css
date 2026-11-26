@@ -1,0 +1,2053 @@
+/* =========================================
+   WETLANDS SIERRA LEONE
+   WEB PROGRAMMING ASSIGNMENT
+   ========================================= */
+
+
+/* =========================================
+   1. GENERAL WEBSITE
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f4;
+    color: #333;
+}
+
+
+/* =========================================
+   2. DASHBOARD HEADER
+   ========================================= */
+
+header {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header img {
+    width: 100px;
+}
+
+header h1 {
+    margin: 10px 0 5px 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 0;
+    font-size: 16px;
+}
+
+
+/* =========================================
+   3. DASHBOARD MAIN AREA
+   ========================================= */
+
+main {
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    text-align: center;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+}
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    color: darkgreen;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #555;
+}
+
+
+/* =========================================
+   4. DASHBOARD CARDS
+   ========================================= */
+
+.dashboard-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    width: 30%;
+    padding: 25px;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    background-color: #f8fbf8;
+}
+
+.card h3 {
+    color: darkgreen;
+    margin-top: 0;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   5. LOGOUT BUTTON
+   ========================================= */
+
+.logout-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 30px;
+    background-color: darkgreen;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.logout-btn:hover {
+    background-color: green;
+}
+
+
+/* =========================================
+   6. LOGIN AND SIGNUP PAGE BACKGROUND
+   ========================================= */
+
+.auth-page {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #eef5ef;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================
+   7. LOGIN BOX
+   ========================================= */
+
+.login-box {
+    width: 420px;
+    margin: 50px auto;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   8. LOGIN HEADER
+   ========================================= */
+
+.login-header {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.login-header img {
+    width: 90px;
+}
+
+.login-header h1 {
+    margin: 10px 0 5px 0;
+    font-size: 25px;
+}
+
+.login-header p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   9. LOGIN FORM
+   ========================================= */
+
+.login-form {
+    padding: 30px;
+}
+
+.login-form h2 {
+    color: darkgreen;
+    text-align: center;
+    margin-top: 0;
+}
+
+.login-text {
+    text-align: center;
+    color: gray;
+    margin-bottom: 25px;
+}
+
+.login-form label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+.login-form input:focus {
+    outline: 2px solid green;
+}
+
+
+/* =========================================
+   10. LOGIN BUTTON
+   ========================================= */
+
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background-color: green;
+}
+
+
+/* =========================================
+   11. CREATE ACCOUNT / LOGIN LINK
+   ========================================= */
+
+.account-text {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.account-text a {
+    color: darkgreen;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.account-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   12. SIGNUP PAGE
+   ========================================= */
+
+.auth-container {
+    width: 420px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.auth-logo {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.auth-container h1 {
+    color: darkgreen;
+    margin-bottom: 5px;
+}
+
+.auth-container > p {
+    color: #666;
+}
+
+.auth-container form {
+    margin-top: 25px;
+}
+
+.auth-container label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+.auth-container input:focus {
+    outline: 2px solid green;
+}
+
+.auth-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-container button:hover {
+    background-color: green;
+}
+
+.auth-container a {
+    color: darkgreen;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
+
+
+/* Wetlands Footer - Wansan Style */
+
+.wetkand-footer {
+    background-color: #103d34;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer-copy {
+    margin: 0;
+    color: #d4a84d;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .wansan-footer {
+        padding: 30px 15px;
+    }
+
+    .footer-copy {
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   14. MOBILE / SMALL SCREEN
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    main {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .dashboard-cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .login-box,
+    .auth-container {
+        width: 90%;
+    }
+}
+
+.form-message {
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 6px;
+    background-color: #e8f5e9;
+    color: #14532d;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ====================================
+   WETLANDS MEMBER PROFILE
+==================================== */
+
+.profile-page {
+    margin: 0;
+    background: #f1f7f2;
+    color: #20372a;
+    font-family: Arial, sans-serif;
+}
+
+.profile-navbar {
+    background: #ffffff;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+.profile-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #17613c;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.profile-brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.profile-navbar nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.profile-navbar nav a {
+    color: #22563a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.profile-navbar nav .profile-logout {
+    background: #17613c;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 7px;
+}
+
+.profile-container {
+    max-width: 1150px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.profile-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.profile-heading h1 {
+    color: #155d39;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.profile-heading p {
+    color: #64736a;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.profile-summary,
+.profile-edit {
+    background: white;
+    border-radius: 14px;
+    padding: 30px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.06);
+}
+
+.profile-summary {
+    text-align: center;
+}
+
+.member-avatar,
+.avatar-placeholder {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+}
+
+.member-avatar {
+    object-fit: cover;
+    border: 4px solid #d8eddf;
+}
+
+.avatar-placeholder {
+    background: #e2f2e6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+}
+
+.profile-summary h2 {
+    color: #17613c;
+    margin-bottom: 5px;
+}
+
+.profile-summary > p {
+    color: #69766c;
+    overflow-wrap: anywhere;
+}
+
+.member-badge {
+    display: inline-block;
+    margin-top: 15px;
+    background: #e3f3e8;
+    color: #16613a;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.profile-about {
+    text-align: left;
+    margin-top: 30px;
+    border-top: 1px solid #e6eee8;
+    padding-top: 20px;
+}
+
+.profile-about h3 {
+    margin: 15px 0 7px;
+    color: #17613c;
+}
+
+.profile-about p {
+    color: #59685d;
+    overflow-wrap: anywhere;
+}
+
+.profile-edit h2 {
+    color: #17613c;
+    margin-bottom: 5px;
+}
+
+.profile-edit > p {
+    color: #6c786f;
+    margin-bottom: 25px;
+}
+
+.profile-edit label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+.profile-edit input,
+.profile-edit textarea,
+.profile-edit select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d3e2d7;
+    border-radius: 8px;
+    font: inherit;
+    background: white;
+}
+
+.profile-edit textarea {
+    resize: vertical;
+}
+
+.profile-edit input:focus,
+.profile-edit textarea:focus,
+.profile-edit select:focus {
+    outline: none;
+    border-color: #218653;
+}
+
+.profile-edit input[readonly] {
+    background: #f3f5f3;
+    color: #68736b;
+}
+
+.profile-edit small {
+    display: block;
+    margin-top: 5px;
+    color: #6b786e;
+}
+
+.save-profile-btn {
+    margin-top: 25px;
+    width: 100%;
+    background: #17613c;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.save-profile-btn:hover {
+    background: #104b2e;
+}
+
+.profile-success,
+.profile-error {
+    padding: 13px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.profile-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.profile-error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.profile-footer {
+    background: #123d28;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 60px;
+}
+
+.profile-footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 750px) {
+    .profile-navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-heading h1 {
+        font-size: 28px;
+    }
+
+    .profile-summary,
+    .profile-edit {
+        padding: 22px;
+    }
+}
+
+/* DASHBOARD NAVIGATION */
+
+.dashboard-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.dashboard-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 6px;
+}
+
+.dashboard-nav a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* PROFILE CARD BUTTON */
+
+.profile-card-btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 18px;
+    background: #17613c;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.profile-card-btn:hover {
+    background: #104b2e;
+}
+
+/* QUICK PROFILE SECTION */
+
+.profile-quick-access {
+    margin: 45px auto;
+    padding: 35px 20px;
+    max-width: 850px;
+    text-align: center;
+    background: #e8f5e9;
+    border-radius: 12px;
+}
+
+.profile-quick-access h2 {
+    color: #17613c;
+    margin-bottom: 12px;
+}
+
+.profile-quick-access p {
+    margin-bottom: 25px;
+    color: #53675a;
+}
+
+.profile-main-btn {
+    display: inline-block;
+    background: #17613c;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.profile-main-btn:hover {
+    background: #104b2e;
+}
+
+/* LOGOUT SPACING */
+
+.dashboard-logout {
+    text-align: center;
+    margin: 30px 0 50px;
+}
+
+/* ==============================
+   EVENTS AND WORKSHOPS
+============================== */
+
+.events-page {
+    margin: 0;
+    background: #f2f8f3;
+    color: #263d2c;
+    font-family: Arial, sans-serif;
+}
+
+.events-header {
+    background: #17613c;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.events-header img {
+    object-fit: contain;
+}
+
+.events-header h1 {
+    margin: 10px 0;
+}
+
+.events-nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+}
+
+.events-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 9px 15px;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 6px;
+}
+
+.events-nav a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.events-container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.events-intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.events-intro h2 {
+    font-size: 34px;
+    color: #17613c;
+    margin-bottom: 12px;
+}
+
+.events-intro p {
+    color: #647468;
+}
+
+.events-stat {
+    background: #e0f2e5;
+    border-radius: 12px;
+    text-align: center;
+    padding: 20px;
+    max-width: 280px;
+    margin: 0 auto 35px;
+}
+
+.events-stat h3 {
+    font-size: 38px;
+    margin: 0;
+    color: #17613c;
+}
+
+.events-stat p {
+    margin-bottom: 0;
+    color: #45604e;
+}
+
+.events-list {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 290px), 1fr)
+    );
+    gap: 25px;
+}
+
+.event-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    border-top: 4px solid #258354;
+}
+
+.event-date {
+    display: inline-block;
+    background: #e4f4e9;
+    color: #17613c;
+    font-weight: bold;
+    padding: 8px 13px;
+    border-radius: 7px;
+    margin-bottom: 15px;
+}
+
+.event-card h3 {
+    color: #175f3b;
+    font-size: 21px;
+    margin: 5px 0 15px;
+}
+
+.event-description {
+    line-height: 1.6;
+    color: #5d6e61;
+}
+
+.event-location,
+.event-time {
+    color: #405a47;
+    font-size: 14px;
+}
+
+.register-event-btn,
+.cancel-event-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-event-btn {
+    background: #17613c;
+    color: white;
+}
+
+.register-event-btn:hover {
+    background: #10492d;
+}
+
+.cancel-event-btn {
+    background: #fce8e8;
+    color: #a12727;
+}
+
+.cancel-event-btn:hover {
+    background: #f9d2d2;
+}
+
+.event-status,
+.event-past {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.event-status {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.event-past {
+    background: #e5e7eb;
+    color: #4b5563;
+}
+
+.events-success,
+.events-error {
+    text-align: center;
+    padding: 14px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.events-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.events-error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+@media (max-width: 600px) {
+    .events-intro h2 {
+        font-size: 28px;
+    }
+
+    .events-container {
+        margin-top: 25px;
+    }
+
+    .event-card {
+        padding: 20px;
+    }
+}
+
+/* ===============================
+   LEARNING RESOURCES PAGE
+================================ */
+
+.resources-page {
+    margin: 0;
+    background: #f2f8f3;
+    color: #263d2c;
+    font-family: Arial, sans-serif;
+}
+
+.resources-header {
+    background: #17613c;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.resources-header h1 {
+    margin: 10px 0;
+}
+
+.resources-nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+}
+
+.resources-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 9px 15px;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 6px;
+}
+
+.resources-nav a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.resources-container {
+    max-width: 1150px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.resources-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.resources-intro h2 {
+    color: #17613c;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.resources-intro p {
+    color: #617267;
+}
+
+/* Learning Progress */
+
+.learning-progress {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+.learning-progress h3 {
+    color: #17613c;
+}
+
+.progress-bar {
+    height: 15px;
+    background: #e0e8e2;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #248653;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+/* Search */
+
+.resources-filters {
+    margin-bottom: 30px;
+}
+
+.resources-filters form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.resources-filters input,
+.resources-filters select {
+    padding: 12px;
+    border: 1px solid #cdded2;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.resources-filters input {
+    flex: 2;
+    min-width: 180px;
+}
+
+.resources-filters select {
+    flex: 1;
+    min-width: 140px;
+}
+
+.resources-filters button {
+    background: #17613c;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.clear-filter {
+    padding: 12px;
+    color: #17613c;
+    text-decoration: none;
+}
+
+/* Resource Cards */
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 290px), 1fr)
+    );
+    gap: 25px;
+}
+
+.resource-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    border-top: 4px solid #248653;
+}
+
+.resource-category {
+    display: inline-block;
+    padding: 7px 12px;
+    background: #e2f3e7;
+    color: #17613c;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.resource-card h3 {
+    color: #17613c;
+    margin: 18px 0 12px;
+}
+
+.resource-card p {
+    color: #5d7063;
+    line-height: 1.7;
+}
+
+.download-resource-btn,
+.complete-resource-btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 18px;
+    background: #17613c;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.complete-resource-btn {
+    width: 100%;
+}
+
+.download-resource-btn:hover,
+.complete-resource-btn:hover {
+    background: #10492d;
+}
+
+.resource-info {
+    display: block;
+    color: #6a796d;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.resource-completed {
+    margin-top: 18px;
+    padding: 12px;
+    background: #dcfce7;
+    color: #166534;
+    border-radius: 7px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.resources-success,
+.resources-error {
+    padding: 14px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.resources-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.resources-error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+@media (max-width: 650px) {
+    .resources-intro h2 {
+        font-size: 27px;
+    }
+
+    .resources-filters form {
+        flex-direction: column;
+    }
+
+    .resources-filters input,
+    .resources-filters select,
+    .resources-filters button {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   WETLANDS LEARNING CENTRE
+===================================== */
+
+.learning-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f7f2;
+    color: #243d2d;
+}
+
+.learning-header {
+    background: #17613c;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.learning-header h1 {
+    margin: 10px 0;
+}
+
+.learning-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.learning-nav a {
+    color: white;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.4);
+    padding: 10px 16px;
+    border-radius: 7px;
+}
+
+.learning-container {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: #17613c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lesson-panel,
+.quiz-panel {
+    background: white;
+    border-radius: 14px;
+    padding: 35px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+.lesson-panel h2,
+.quiz-panel h2 {
+    color: #17613c;
+    font-size: 30px;
+}
+
+.lesson-panel h3 {
+    color: #17613c;
+    margin-top: 28px;
+}
+
+.lesson-type {
+    background: #e2f3e7;
+    color: #17613c;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.lesson-subtitle {
+    color: #657568;
+    line-height: 1.7;
+}
+
+.lesson-duration {
+    color: #66806e;
+    font-size: 14px;
+}
+
+.lesson-article {
+    font-size: 16px;
+    line-height: 2;
+    color: #354c3b;
+    padding: 20px;
+    background: #f7faf7;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.lesson-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 25px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #111;
+}
+
+.lesson-video iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.lesson-finish {
+    background: #eaf6ed;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 35px;
+    text-align: center;
+}
+
+.learning-btn,
+.learning-secondary-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 12px 6px 0 0;
+    cursor: pointer;
+}
+
+.learning-btn {
+    background: #17613c;
+    color: white;
+    border: none;
+}
+
+.learning-btn:hover {
+    background: #10482d;
+}
+
+.learning-secondary-btn {
+    background: #e4f0e7;
+    color: #17613c;
+}
+
+.quiz-question {
+    padding: 22px 0;
+    border-bottom: 1px solid #e3ebe5;
+}
+
+.quiz-question h3 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.quiz-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    border: 1px solid #dce8df;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.quiz-option:hover {
+    background: #f0f8f2;
+}
+
+.quiz-option input {
+    accent-color: #17613c;
+}
+
+.quiz-submit {
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.quiz-result {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.quiz-result h3 {
+    color: #17613c;
+    font-size: 25px;
+}
+
+.quiz-score {
+    font-size: 65px;
+    font-weight: bold;
+    color: #17613c;
+    margin: 25px 0;
+}
+
+.lesson-pending {
+    display: block;
+    color: #8b6418;
+    background: #fff3d5;
+    padding: 9px;
+    border-radius: 7px;
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    .lesson-panel,
+    .quiz-panel {
+        padding: 22px;
+    }
+
+    .lesson-panel h2,
+    .quiz-panel h2 {
+        font-size: 24px;
+    }
+
+    .learning-container {
+        margin-top: 25px;
+    }
+}
+
+/* ==================================
+   WETLANDS COMMUNITY FORUM
+================================== */
+
+.community-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f8f3;
+    color: #263d2c;
+}
+
+.community-header {
+    background: #17613c;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.community-header h1 {
+    margin: 10px 0;
+}
+
+.community-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.community-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid rgba(255,255,255,0.4);
+    padding: 10px 15px;
+    border-radius: 7px;
+}
+
+.community-nav a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.community-container {
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.community-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.community-intro h2 {
+    color: #17613c;
+    font-size: 32px;
+}
+
+.community-intro p {
+    color: #617267;
+    line-height: 1.7;
+}
+
+.community-create,
+.discussion-card,
+.discussion-full,
+.reply-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.community-create h3,
+.community-discussions > h3,
+.replies-section > h3 {
+    color: #17613c;
+    margin-bottom: 20px;
+}
+
+.community-create form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.community-create label {
+    font-weight: bold;
+}
+
+.community-create input,
+.community-create textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #cdded2;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.community-create button,
+.community-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #17613c;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.community-create button {
+    align-self: flex-start;
+}
+
+.community-create button:hover,
+.community-btn:hover {
+    background: #10492d;
+}
+
+.community-discussions {
+    margin-top: 40px;
+}
+
+.discussion-card {
+    border-left: 4px solid #248653;
+}
+
+.discussion-card h3 a {
+    color: #17613c;
+    text-decoration: none;
+}
+
+.discussion-card h3 a:hover {
+    text-decoration: underline;
+}
+
+.discussion-meta {
+    color: #718075;
+    font-size: 14px;
+}
+
+.discussion-preview {
+    color: #455d4b;
+    line-height: 1.7;
+    margin: 18px 0;
+}
+
+.discussion-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.community-back {
+    display: inline-block;
+    color: #17613c;
+    font-weight: bold;
+    text-decoration: none;
+    margin-bottom: 22px;
+}
+
+.discussion-full h2 {
+    color: #17613c;
+}
+
+.discussion-message {
+    line-height: 1.9;
+    margin-top: 25px;
+    overflow-wrap: anywhere;
+}
+
+.reply-card {
+    border-left: 3px solid #8ac49b;
+}
+
+.reply-author {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.reply-author strong {
+    color: #17613c;
+}
+
+.reply-author span {
+    color: #718075;
+    font-size: 13px;
+}
+
+.reply-card p {
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.community-error {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 13px;
+    border-radius: 7px;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 650px) {
+    .community-container {
+        margin-top: 25px;
+    }
+
+    .community-intro h2 {
+        font-size: 26px;
+    }
+
+    .community-create,
+    .discussion-card,
+    .discussion-full,
+    .reply-card {
+        padding: 20px;
+    }
+}
+
+/* ======================================
+   WETLANDS ADMIN DASHBOARD
+====================================== */
+
+.admin-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f7f2;
+    color: #243d2d;
+}
+
+.admin-header {
+    background: #124e32;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+.admin-header h1 {
+    margin: 12px 0 5px;
+}
+
+.admin-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.admin-nav a {
+    color: white;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.4);
+    padding: 11px 18px;
+    border-radius: 7px;
+}
+
+.admin-nav a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.admin-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.admin-welcome {
+    margin-bottom: 35px;
+}
+
+.admin-welcome h2 {
+    color: #17613c;
+    font-size: 30px;
+}
+
+.admin-welcome p {
+    color: #657568;
+    line-height: 1.7;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(180px, 1fr)
+    );
+    gap: 20px;
+}
+
+.admin-stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 4px solid #248653;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.admin-stat-card span {
+    color: #617267;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.admin-stat-card h3 {
+    color: #17613c;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.admin-stat-card p {
+    color: #718075;
+    font-size: 13px;
+}
+
+.admin-management,
+.admin-recent {
+    margin-top: 45px;
+}
+
+.admin-management h2,
+.admin-recent h2 {
+    color: #17613c;
+    margin-bottom: 22px;
+}
+
+.admin-management-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(230px, 1fr)
+    );
+    gap: 20px;
+}
+
+.admin-management-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.admin-management-card h3 {
+    color: #17613c;
+}
+
+.admin-management-card p {
+    color: #657568;
+    line-height: 1.7;
+}
+
+.admin-management-card span {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 12px;
+    background: #e2f3e7;
+    color: #17613c;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.admin-table-wrap {
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 16px;
+    border-bottom: 1px solid #e7eee9;
+}
+
+.admin-table th {
+    background: #e8f4eb;
+    color: #17613c;
+}
+
+.admin-table tr:hover {
+    background: #f7faf8;
+}
+
+.admin-role {
+    background: #e2f3e7;
+    color: #17613c;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    .admin-welcome h2 {
+        font-size: 25px;
+    }
+
+    .admin-container {
+        margin-top: 25px;
+    }
+
+    .admin-stat-card h3 {
+        font-size: 30px;
+    }
+}
+
+/* ADMIN MEMBER MANAGEMENT */
+
+.admin-member-search {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.admin-member-search form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.admin-member-search input {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px;
+    border: 1px solid #cdded2;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.admin-member-search button,
+.admin-role-form button {
+    background: #17613c;
+    color: white;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.admin-member-search a {
+    color: #17613c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.admin-role-form {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.admin-role-form select {
+    padding: 10px;
+    border: 1px solid #cdded2;
+    border-radius: 7px;
+}
+
+.admin-alert-success,
+.admin-alert-error {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.admin-alert-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.admin-alert-error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* =====================================
+   ADMIN EVENT MANAGEMENT
+===================================== */
+
+.admin-event-form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    margin-bottom: 35px;
+}
+
+.admin-event-form h2 {
+    color: #17613c;
+    margin-bottom: 25px;
+}
+
+.admin-event-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admin-event-form label {
+    font-weight: bold;
+    color: #304c37;
+}
+
+.admin-event-form input,
+.admin-event-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border: 1px solid #cdded2;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.admin-event-form input:focus,
+.admin-event-form textarea:focus {
+    outline: 2px solid #248653;
+    outline-offset: 1px;
+}
+
+.admin-event-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.admin-event-actions button {
+    background: #17613c;
+    color: white;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.admin-event-actions a {
+    color: #17613c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.admin-event-description {
+    color: #718075;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.admin-event-row-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.admin-edit-btn {
+    background: #e2f3e7;
+    color: #17613c;
+    padding: 10px 15px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.admin-delete-btn {
+    background: #b42318;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.admin-delete-btn:hover {
+    background: #8f1d14;
+}
+
+@media (max-width: 650px) {
+    .admin-event-form {
+        padding: 20px;
+    }
+
+    .admin-event-row-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,15 @@
+
+# Private database configuration
+db.php
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Uploaded user files
+uploads/
+
+# Temporary files
+*.log
+.DS_Store
